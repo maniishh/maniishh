@@ -13,9 +13,10 @@
 
 # 👨‍💻 About Me
 
-* 🎓 B.Tech Student
+* 🎓 B.Tech Electrical Engineering Student
+* ⚡ Aspiring Electrical Engineer
 * 🧠 Competitive Programmer
-* ⚡ Solving Data Structures & Algorithms in **C++**
+* 🚀 Solving Data Structures & Algorithms in **C++**
 * 🌱 Currently learning **System Design & Open Source**
 
 ---
